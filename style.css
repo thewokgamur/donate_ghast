@@ -91,7 +91,7 @@ body {
 
 /* Sociabuzz ditanam langsung di halaman */
 .support-center { display: flex; justify-content: center; padding: 36px 0 0; }
-#support-slot { width: 500%; max-width: 700px; }
+#support-slot { width: 100%; max-width: 700px; }
 #support-slot iframe {
   display: block; width: 500%; height: min(800px, 88vh); min-height: 560px;
   border: 2px solid #a78bfa; border-radius: 16px; background: transparent;
