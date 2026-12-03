@@ -22,7 +22,7 @@ body {
   position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 500%;margin-left: 200px;
   background: var(--art) center -10% / cover no-repeat, linear-gradient(160deg, #8a6fd6, #3a2f86 60%, #5a2f6e);
   background-blend-mode: multiply;
-  filter: blur(7px); opacity: .85;
+  filter: blur(0px); opacity: .85;
 }
 .bg-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,13,38,.55), rgba(15,13,38,.82)); }
 .bg-grid {
