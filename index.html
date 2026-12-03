@@ -40,7 +40,10 @@
     </div>
 
     <section class="support-center">
-      <div id="support-slot"></div>
+      <div id="support-slot">
+        <iframe id="sbEmbed" title="Form dukungan Sociabuzz" allow="microphone; payment" loading="lazy"></iframe>
+        <noscript><a href="https://sociabuzz.com/disitaharidamdam" target="_blank" rel="noopener">Buka halaman dukungan Sociabuzz</a></noscript>
+      </div>
     </section>
 
     <footer>
@@ -48,21 +51,10 @@
     </footer>
   </main>
 
-  <!-- Tombol dukungan Sociabuzz milikmu -->
-  <script src="https://storage.sociabuzz.com/storage/js/main/buttononwebsite/index.min.js"></script>
   <script>
-    sbBoW.draw("disitaharidamdam", "QmVyaSBEdWt1bmdhbg", "position-bottom-middle", "#76CC11", "#FFFFFF");
-
-    // Widget Sociabuzz membuat tombol melayang (#wrapperFloatingBtn) di pojok layar.
-    // Tombolnya dipindah ke #support-slot di tengah halaman; popup pembayarannya tetap bekerja.
-    (function () {
-      const slot = document.getElementById('support-slot');
-      const wrapper = document.getElementById('wrapperFloatingBtn');
-      const holder = wrapper && wrapper.querySelector('.floating-btn');
-      if (!slot || !wrapper || !holder) return;
-      slot.appendChild(holder);
-      wrapper.style.display = 'none';
-    })();
+    // Isi halaman Sociabuzz ditampilkan langsung di dalam web ini.
+    document.getElementById('sbEmbed').src =
+      'https://sociabuzz.com/disitaharidamdam/bow?ref=' + encodeURIComponent(window.location.href);
   </script>
 </body>
 </html>
