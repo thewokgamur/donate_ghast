@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0d26">
-  <title>Beri Dukungan — Happy Ghast</title>
+  <title>Beri Dukungan — Dedi Damdam</title>
   <meta name="description" content="Halaman dukungan untuk Dedi Damdam. Terima kasih sudah mampir!">
   <link rel="stylesheet" href="style.css?v=3">
 
@@ -15,6 +15,10 @@
     #support-slot iframe { width: 100% !important; max-width: 100% !important; border: 0 !important; box-shadow: none !important; }
     /* Banner di HP: sama lebar dengan konten (desktop tidak berubah). */
     @media (max-width: 700px) {
+      /* Cegah halaman melebar ke samping di HP (penyebab tampilan jadi "zoom out"). */
+      html, body { overflow-x: hidden !important; width: 100% !important; max-width: 100% !important; }
+      .bg-art { scale: 100% !important; margin-left: 0 !important; inset: 0 !important; }
+      .page-shell { width: calc(100% - 28px) !important; max-width: 100% !important; }
       .hero-card { overflow: hidden !important; }
       .banner { width: 100% !important; left: 0 !important; height: 220px !important;
                 background-size: 100% auto !important; background-position: center 6% !important; }
@@ -37,7 +41,7 @@
       <div class="profile-row">
         <div class="avatar" role="img" aria-label="Avatar karakter peri"></div>
         <div class="profile-text">
-          <h1>Happy Ghast</h1>
+          <h1>Dedi Damdam</h1>
           <p>sociabuzz.com/disitaharidamdam <span class="verified">✓</span></p>
           <span class="profile-chip"><i></i> Kreator</span>
         </div>
