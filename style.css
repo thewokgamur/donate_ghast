@@ -57,7 +57,7 @@ body {
 /* Profil: avatar chibi menimpa banner, nama besar di kanan */
 .profile-row { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 22px; margin: -80px 0 0 clamp(18px, 8vw, 90px); }
 .avatar {
-  flex: 0 0 auto; width: 104px; height: 104px; border-radius: 50%;
+  flex: 0 0 auto; width: 104px; height: 104px; border-radius: 0%;
   background: var(--art1) 47% 12% / 260% auto no-repeat, #fff;
   border: 3px solid rgba(255,255,255,.85); box-shadow: 0 8px 30px rgba(0,0,0,.4);
 }
