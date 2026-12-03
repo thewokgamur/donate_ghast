@@ -19,12 +19,12 @@ body {
 
 /* Latar: karakter diburamkan memenuhi layar, digelapkan seperti referensi */
 .bg-art {
-  position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 200%;margin-left: 200px;
-  background: var(--art) center -10% / cover no-repeat, linear-gradient(160deg, #8a6fd6, #3a2f86 60%, #5a2f6e);
-  background-blend-mode: normal;
-  filter: opacity: .85;
+  position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 250%;margin-left: 10px;
+  background: var(--art) center -0% / cover no-repeat, linear-gradient(160deg, #8a6fd6, #3a2f86 50%, #5a2f6e);
+  background-blend-mode: multiply;
+  filter: opacity: 0.45;
 }
-.bg-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,13,38,.55), rgba(15,13,38,.82)); }
+.bg-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(29 25 80 / 51%), rgb(0 0 0 / 100%)); }
 .bg-grid {
   position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .12;
   background-image: linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px);
@@ -43,8 +43,8 @@ body {
 .hero-card { position: relative; }
 .banner {
   position: relative; height: 330px; width: 1000px; overflow: hidden; border-radius: 16px 16px 0 0; left: -125px;
-  background: var(--art) center 15% / 150% auto no-repeat;
-  background-blend-mode: multiply;
+  background: var(--art) center 15% / 100% auto no-repeat;
+  background-blend-mode: normal;
   -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
   mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
 }
