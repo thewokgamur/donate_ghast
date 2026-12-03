@@ -99,7 +99,7 @@ body {
   display: block; width: 100%; height: min(800px, 88vh); min-height: 560px;
   border: 0; border-radius: 12px; background: transparent;
   /* Bila isi Sociabuzz berlatar putih dan ingin tampil gelap, aktifkan baris ini: */
-  /* filter: invert(.92) hue-rotate(180deg); */
+  filter: invert(.92) hue-rotate(180deg);
 }
 #support-slot noscript a { color: #e9e1ff; }
 
