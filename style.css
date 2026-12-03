@@ -89,16 +89,15 @@ body {
 
 .how-to { margin: 0; padding: 14px 16px 14px 32px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); backdrop-filter: blur(14px); font-size: 11.5px; line-height: 1.8; color: #d6d2ec; }
 
-/* Sociabuzz ditanam langsung di halaman, dibungkus kartu bergaya web ini */
+/* Sociabuzz ditanam langsung di halaman, outline pas mengikuti lebar formulir */
 .support-center { display: flex; justify-content: center; padding: 8px 0 0; }
 #support-slot {
-  width: 100%; max-width: 300px; padding: 14px; border: 1px solid var(--line); border-radius: 18px;
+  width: min(100%, 700px); padding: 14px; border: 1px solid var(--line); border-radius: 18px;
 }
 .embed-head { display: flex; justify-content: center; margin: 2px 0 12px; }
 #support-slot iframe {
   display: block; width: 100%; height: min(800px, 88vh); min-height: 560px;
   border: 0; border-radius: 12px; background: transparent;
-  /* Bila isi Sociabuzz berlatar putih dan ingin tampil gelap, aktifkan baris ini: */
   filter: invert(.92) hue-rotate(180deg);
 }
 #support-slot noscript a { color: #e9e1ff; }
