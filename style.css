@@ -19,7 +19,7 @@ body {
 
 /* Latar: karakter diburamkan memenuhi layar, digelapkan seperti referensi */
 .bg-art {
-  position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 250%;margin-left: 10px;
+  position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 150%;margin-left: 10px;
   background: var(--art) center -0% / cover no-repeat, linear-gradient(160deg, #8a6fd6, #3a2f86 50%, #5a2f6e);
   background-blend-mode: multiply;
   filter: opacity: 0.45;
