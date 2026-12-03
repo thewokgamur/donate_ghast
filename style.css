@@ -20,7 +20,7 @@ body {
 /* Latar: karakter diburamkan memenuhi layar, digelapkan seperti referensi */
 .bg-art {
   position: fixed; inset: 0px; z-index: 0; pointer-events: none; scale: 200%;margin-left: 200px;
-  background: var(--art) center -10% / cover no-repeat;
+  background: var(--art) center -10% / cover no-repeat, linear-gradient(160deg, #8a6fd6, #3a2f86 60%, #5a2f6e);
   background-blend-mode: multiply;
   filter: opacity: .85;
 }
