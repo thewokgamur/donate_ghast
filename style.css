@@ -8,6 +8,7 @@
   --muted: #a9a5c6;
   --accent: #7d86ff;
   --accent-2: #cfa8ff;
+  --art1: url('assets/star gyate.webp');
   --art: url('assets/character.webp');
 }
 * { box-sizing: border-box; }
@@ -57,7 +58,7 @@ body {
 .profile-row { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 22px; margin: -80px 0 0 clamp(18px, 8vw, 90px); }
 .avatar {
   flex: 0 0 auto; width: 104px; height: 104px; border-radius: 50%;
-  background: var(--art) 47% 12% / 260% auto no-repeat, #fff;
+  background: var(--art1) 47% 12% / 260% auto no-repeat, #fff;
   border: 3px solid rgba(255,255,255,.85); box-shadow: 0 8px 30px rgba(0,0,0,.4);
 }
 .profile-text { padding-bottom: 2px; min-width: 0; }
