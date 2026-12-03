@@ -93,7 +93,7 @@ body {
 .support-center { display: flex; justify-content: center; padding: 36px 0 0; }
 #support-slot { width: 100%; max-width: 700px; }
 #support-slot iframe {
-  display: block; width: 500%; height: min(80px, 88vh); min-height: 560px;
+  display: block; width: 500%; height: min(80px, 88vh); min-height: 60px;
   border: 2px solid #a78bfa; border-radius: 16px; background: transparent;
   box-shadow: 0 0 26px rgba(167,139,250,.25);
 }
