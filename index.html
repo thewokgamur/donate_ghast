@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0d26">
   <title>Beri Dukungan — Happy Ghast</title>
-  <meta name="description" content="Halaman dukungan untuk happy ghast. Terima kasih sudah mampir!">
+  <meta name="description" content="Halaman dukungan untuk Dedi Damdam. Terima kasih sudah mampir!">
   <link rel="stylesheet" href="style.css?v=3">
 
   <style>
@@ -13,6 +13,12 @@
     .support-center { display: flex !important; justify-content: center !important; }
     #support-slot { width: min(100%, 700px) !important; max-width: 700px !important; }
     #support-slot iframe { width: 100% !important; max-width: 100% !important; border: 0 !important; box-shadow: none !important; }
+    /* Banner di HP: sama lebar dengan konten (desktop tidak berubah). */
+    @media (max-width: 700px) {
+      .hero-card { overflow: hidden !important; }
+      .banner { width: 100% !important; left: 0 !important; height: 220px !important;
+                background-size: 100% auto !important; background-position: center 6% !important; }
+    }
   </style>
 </head>
 <body>
