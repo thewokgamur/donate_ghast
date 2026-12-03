@@ -96,7 +96,7 @@ body {
 }
 .embed-head { display: flex; justify-content: center; margin: 2px 0 12px; }
 #support-slot iframe {
-  display: block; width: 100%; height: min(800px, 88vh); min-height: 560px;
+  display: block; width: 100%; max-width: 100%; height: min(800px, 88vh); min-height: 560px;
   border: 0; border-radius: 12px; background: transparent;
   filter: invert(.92) hue-rotate(180deg);
 }
