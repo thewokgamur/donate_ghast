@@ -92,7 +92,7 @@ body {
 /* Sociabuzz ditanam langsung di halaman, dibungkus kartu bergaya web ini */
 .support-center { display: flex; justify-content: center; padding: 8px 0 0; }
 #support-slot {
-  width: 100%; max-width: 700px; padding: 14px; border: 1px solid var(--line); border-radius: 18px;
+  width: 100%; max-width: 300px; padding: 14px; border: 1px solid var(--line); border-radius: 18px;
 }
 .embed-head { display: flex; justify-content: center; margin: 2px 0 12px; }
 #support-slot iframe {
