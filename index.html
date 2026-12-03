@@ -8,6 +8,12 @@
   <meta name="description" content="Halaman dukungan untuk Dedi Damdam. Terima kasih sudah mampir!">
   <link rel="stylesheet" href="style.css?v=3">
 
+  <style>
+    /* Gaya penting disimpan di sini agar tidak tertimpa style.css lama. */
+    .support-center { display: flex !important; justify-content: center !important; }
+    #support-slot { width: min(100%, 700px) !important; max-width: 700px !important; }
+    #support-slot iframe { width: 100% !important; max-width: 100% !important; border: 0 !important; box-shadow: none !important; }
+  </style>
 </head>
 <body>
   <div class="bg-art"></div>
@@ -40,9 +46,9 @@
     </div>
 
     <section class="support-center">
-      <div id="support-slot">
+      <div id="support-slot" style="width:min(100%,700px);max-width:700px;margin:0 auto;padding:14px;border:1px solid rgba(206,200,255,.16);border-radius:18px;box-sizing:border-box;">
         <div class="embed-head"><span class="profile-chip"><i></i> Dukungan aman via Sociabuzz</span></div>
-        <iframe id="sbEmbed" title="Form dukungan Sociabuzz" allow="microphone; payment" loading="lazy"></iframe>
+        <iframe id="sbEmbed" style="display:block;width:100%;max-width:100%;border:0;border-radius:12px;height:min(800px,88vh);min-height:560px;filter:invert(.92) hue-rotate(180deg);" title="Form dukungan Sociabuzz" allow="microphone; payment" loading="lazy"></iframe>
         <noscript><a href="https://sociabuzz.com/disitaharidamdam" target="_blank" rel="noopener">Buka halaman dukungan Sociabuzz</a></noscript>
       </div>
     </section>
